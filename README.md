@@ -7,6 +7,7 @@ Simple visualizations of EV Chargers.
 | DC_Fast_Chargers_Map_USA-Animated | Same as above but animated and cool, BUT super slow to load     |
 | Networks    | A density heatmap of states and charge networks. California is winning this.    |
 | Facility_Types | Breakout by Facility Type in a stacked bar chart |
+| I90_Road_Trip_Planner | Stevenson, WA ⇄ Sioux Falls, SD on I-90 in a 2022 Ioniq 5: route map, every charger along the way, 100 kW+ fast-charger table with amenities, and a time-optimal charging plan with a Bozeman overnight |
 
 
 
