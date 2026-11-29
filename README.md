@@ -13,10 +13,15 @@ Simple visualizations of EV Chargers.
 # How to use
 * Know how to use any kind of Jupyter Notebook.
 * Run the Download_Latest_Data notebook FIRST.
-* Install geopandas and plotly libraries.
+* Install geopandas and plotly libraries (tested with JupyterLab 4.6, pandas 3.0, plotly 7.1, geopandas 1.1 on Python 3.11).
 * Open the .ipynb file in your notebook.
 * Run notebook.
 * Profit!
+
+# Data source
+Station data comes from the AFDC Alternative Fuel Stations API. In late 2025 NREL became the
+National Laboratory of the Rockies (NLR) and the API host moved from `developer.nrel.gov`
+(no longer resolves) to `developer.nlr.gov`. `Download_Latest_Data` uses the new host.
 
 ![image](https://github.com/jeffHoltStevenson/EV_Charging_Notebooks/assets/1831611/6833e408-41f9-4c98-a88d-69e62c686773)
 
