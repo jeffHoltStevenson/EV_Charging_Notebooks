@@ -1,0 +1,13 @@
+{
+  "Route": "I-90 via Bozeman",
+  "Overnight": "The LARK Hotel - Tesla Destination, Bozeman",
+  "Miles (one way)": 1590,
+  "Driving h (one way)": 28.9,
+  "Charging stops (round trip)": 22,
+  "Charging min (round trip)": 439,
+  "Total h (round trip)": 65.7,
+  "Longest day (h)": 18.7,
+  "CCS 100 kW+ sites": 54,
+  "Longest CCS gap (mi)": 133,
+  "Longest 100 kW+ CCS gap (mi)": 255
+}
