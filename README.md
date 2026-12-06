@@ -18,6 +18,9 @@ Simple visualizations of EV Chargers.
 
 # How to use
 * Know how to use any kind of Jupyter Notebook.
+* Get a free AFDC API key at https://developer.nlr.gov/signup/ and save it in a file named
+  `afdc_api_key.txt` in this folder (or set the `AFDC_API_KEY` environment variable).
+  The file is in `.gitignore`, so the key is never pushed to GitHub.
 * Run the Download_Latest_Data notebook FIRST.
 * Install geopandas and plotly libraries (tested with JupyterLab 4.6, pandas 3.0, plotly 7.1, geopandas 1.1 on Python 3.11).
 * Open the .ipynb file in your notebook.
