@@ -7,6 +7,7 @@ Simple visualizations of EV Chargers.
 | DC_Fast_Chargers_Map_USA-Animated | Same as above but animated and cool, BUT super slow to load     |
 | Networks    | A density heatmap of states and charge networks. California is winning this.    |
 | Facility_Types | Breakout by Facility Type in a stacked bar chart |
+| Bjorn_Data | Bjørn Nyland's EV test results (charging curves, highway range, 1000 km challenge, acceleration, braking, noise, weight, degradation, bananas): 15 filterable charts with the Ioniq 5 highlighted |
 | I90_Road_Trip_Planner | Stevenson, WA ⇄ Sioux Falls, SD on I-90 in a 2022 Ioniq 5: route map, every charger along the way, 100 kW+ fast-charger table with amenities, and a time-optimal charging plan with a Bozeman overnight |
 | I84_I80_Road_Trip_Planner | Alternative route via Salt Lake City (I-84 / I-80 / I-29): finds a halfway overnight, compares a charging hotel vs. a DC-fast town, and compares against the I-90 route |
 | Best_Charging_Route_Planner | Scores four routes (I-90, I-90/I-94, I-84/I-80 via Salt Lake City, I-84/I-80/I-76 via Denver) on fast-charger density and halfway charging hotels, then plans the best one |
