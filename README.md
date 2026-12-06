@@ -11,6 +11,7 @@ Simple visualizations of EV Chargers.
 | I84_I80_Road_Trip_Planner | Alternative route via Salt Lake City (I-84 / I-80 / I-29): finds a halfway overnight, compares a charging hotel vs. a DC-fast town, and compares against the I-90 route |
 | Best_Charging_Route_Planner | Scores four routes (I-90, I-90/I-94, I-84/I-80 via Salt Lake City, I-84/I-80/I-76 via Denver) on fast-charger density and halfway charging hotels, then plans the best one |
 | Route_Hotel_Chargers_Map | Interactive map of every hotel with Level 2 charging along the I-90 and I-84/I-80 routes; click a hotel for chargers, access, pricing, nearest fast charger and directions |
+| PNW_Hotel_Chargers_Map | Interactive map of every hotel with Level 2 charging in Washington, Oregon, Northern California, Southern B.C. and Vancouver Island, with click popups and a towns-with-the-most-charging-hotels table |
 
 
 
