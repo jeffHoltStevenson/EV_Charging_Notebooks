@@ -11,7 +11,7 @@ Simple visualizations of EV Chargers.
 | I90_Road_Trip_Planner | Stevenson, WA ⇄ Sioux Falls, SD on I-90 in a 2022 Ioniq 5: route map, every charger along the way, 100 kW+ fast-charger table with amenities, and a time-optimal charging plan with a Bozeman overnight |
 | I84_I80_Road_Trip_Planner | Alternative route via Salt Lake City (I-84 / I-80 / I-29): finds a halfway overnight, compares a charging hotel vs. a DC-fast town, and compares against the I-90 route |
 | Best_Charging_Route_Planner | Scores four routes (I-90, I-90/I-94, I-84/I-80 via Salt Lake City, I-84/I-80/I-76 via Denver) on fast-charger density and halfway charging hotels, then plans the best one |
-| Route_Hotel_Chargers_Map | Interactive map of every hotel with Level 2 charging along the I-90 and I-84/I-80 routes; click a hotel for chargers, access, pricing, nearest fast charger and directions |
+| Route_Hotel_Chargers_Map | Interactive map of every hotel with Level 2 charging along the I-90 and I-84/I-80 routes; click a hotel for chargers, access, pricing, its website, nearest fast charger and directions |
 | PNW_Hotel_Chargers_Map | Interactive map of every hotel with Level 2 charging in Washington, Oregon, Northern California, Southern B.C. and Vancouver Island, with click popups (including a link to each hotel's website) and a towns-with-the-most-charging-hotels table |
 
 
@@ -33,8 +33,9 @@ Simple visualizations of EV Chargers.
 Station data comes from the AFDC Alternative Fuel Stations API. In late 2025 NREL became the
 National Laboratory of the Rockies (NLR) and the API host moved from `developer.nrel.gov`
 (no longer resolves) to `developer.nlr.gov`. `Download_Latest_Data` uses the new host.
-Driving routes (OSRM) and hotel names, websites and amenities (OpenStreetMap) aren't in the AFDC data, so the
-road-trip and hotel notebooks still fetch those once and cache them in `trip_data/`.
+Driving routes (OSRM), hotel names, websites and amenities (OpenStreetMap) and extra hotel websites
+(Overture Maps, via `overture_hotels.py`) aren't in the AFDC data, so the road-trip and hotel notebooks fetch
+those once and cache them in `trip_data/`. Hotels with no known website link to their Google Maps page.
 
 ![image](https://github.com/jeffHoltStevenson/EV_Charging_Notebooks/assets/1831611/6833e408-41f9-4c98-a88d-69e62c686773)
 
