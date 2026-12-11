@@ -2,7 +2,7 @@
 Simple visualizations of EV Chargers.
 | Notebook    | Description |
 | -------- | -------  |
-| Download_Latest_Data | Run this first to get the latest data |
+| Download_Latest_Data | Run this first: saves every public charger in the US and Canada, with charger power (kW), to `latest.csv`. All the other notebooks read that file |
 | DC_Fast_Chargers_Map_USA | Map of the USA with current DC fast chargers with 4 or more dispensers    |
 | DC_Fast_Chargers_Map_USA-Animated | Same as above but animated and cool, BUT super slow to load     |
 | Networks    | A density heatmap of states and charge networks. California is winning this.    |
@@ -21,7 +21,9 @@ Simple visualizations of EV Chargers.
 * Get a free AFDC API key at https://developer.nlr.gov/signup/ and save it in a file named
   `afdc_api_key.txt` in this folder (or set the `AFDC_API_KEY` environment variable).
   The file is in `.gitignore`, so the key is never pushed to GitHub.
-* Run the Download_Latest_Data notebook FIRST.
+* Run the Download_Latest_Data notebook FIRST, and again whenever you want fresher charger data.
+  It's the only notebook that calls the charger API; the others read `latest.csv`
+  (the road-trip and hotel notebooks through `local_stations.py`).
 * Install geopandas and plotly libraries (tested with JupyterLab 4.6, pandas 3.0, plotly 7.1, geopandas 1.1 on Python 3.11).
 * Open the .ipynb file in your notebook.
 * Run notebook.
@@ -31,6 +33,8 @@ Simple visualizations of EV Chargers.
 Station data comes from the AFDC Alternative Fuel Stations API. In late 2025 NREL became the
 National Laboratory of the Rockies (NLR) and the API host moved from `developer.nrel.gov`
 (no longer resolves) to `developer.nlr.gov`. `Download_Latest_Data` uses the new host.
+Driving routes (OSRM) and hotel names, websites and amenities (OpenStreetMap) aren't in the AFDC data, so the
+road-trip and hotel notebooks still fetch those once and cache them in `trip_data/`.
 
 ![image](https://github.com/jeffHoltStevenson/EV_Charging_Notebooks/assets/1831611/6833e408-41f9-4c98-a88d-69e62c686773)
 
